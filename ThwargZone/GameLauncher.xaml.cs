@@ -60,6 +60,8 @@ namespace ThwargZone
             {
                 this.Title = "ThwargZone - Asheron's Call";
             }
+
+            imgBackgroundImage.ImageSource = GetCurrentBackground();
         }
         
         private void TitleBar_MouseLeftButtonDown(object sender, MouseButtonEventArgs e)
